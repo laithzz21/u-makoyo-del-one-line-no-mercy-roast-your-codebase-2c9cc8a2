@@ -1,0 +1,1 @@
+Your codebase is 80% TODO comments from 2019 and the other 20% is one 4,000-line function nobody dares to touch.
